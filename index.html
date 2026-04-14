@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description"
+    content="M. Rajkumar — Railway & Power Systems Engineer with 11.5+ years of expertise in OHE, Traction Substations and Project Management." />
+  <title>M. RAJKUMAR — Rail & Power Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NOISE TEXTURE -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- CUSTOM CURSOR (pointer devices) -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-logo">RK<span>.</span></div>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#experience">XP</a></li>
+      <li><a href="#projects">PROJECTS</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <ul role="list">
+      <li><a href="#about" onclick="closeMobile()">ABOUT</a></li>
+      <li><a href="#experience" onclick="closeMobile()">EXPERIENCE</a></li>
+      <li><a href="#projects" onclick="closeMobile()">PROJECTS</a></li>
+      <li><a href="#skills" onclick="closeMobile()">SKILLS</a></li>
+      <li><a href="#contact" onclick="closeMobile()">CONTACT</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home" aria-label="Introduction">
+    <div class="hero-bg-text" aria-hidden="true">ENGINEER</div>
+
+    <div class="hero-content">
+      <p class="hero-tag">[ RAILWAY &amp; POWER SYSTEMS ]</p>
+
+      <h1 class="hero-name">
+        <div class="brutal-badge pos-1">✦ ENGINEER ✦</div>
+        <span class="line">M.</span>
+        <span class="line accent">RAJ<div class="brutal-badge pos-2 shape-star">★</div></span>
+        <span class="line">KUMAR</span>
+      </h1>
+
+      <div class="hero-sub">
+        <span class="badge">11.5+ YRS EXP</span>
+        <span class="sep" aria-hidden="true">///</span>
+        <span class="role-text">Deputy Project Manager</span>
+      </div>
+
+      <p class="hero-desc">
+        Traction substation specialist. OHE execution lead.<br />
+        Turning complex rail infrastructure into reality — on time, on budget.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#experience" class="btn-primary">VIEW EXPERIENCE</a>
+        <a href="#contact" class="btn-ghost">GET IN TOUCH →</a>
+      </div>
+
+      <div class="hero-stats" aria-label="Key statistics">
+        <div class="stat">
+          <span class="stat-num" data-count="196">0</span><span aria-label="kilometres">KM</span>
+          <p>OHE Executed</p>
+        </div>
+        <span class="stat-divider" aria-hidden="true">/</span>
+        <div class="stat">
+          <span class="stat-num" data-count="4">0</span>
+          <p>TSS Installed</p>
+        </div>
+        <span class="stat-divider" aria-hidden="true">/</span>
+        <div class="stat">
+          <span class="stat-num" data-count="13">0</span>
+          <p>SP/SSP Sites</p>
+        </div>
+        <span class="stat-divider" aria-hidden="true">/</span>
+        <div class="stat">
+          <span class="stat-num" data-count="11">0</span><span aria-label="plus">+</span>
+          <p>Years Active</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status panel (desktop only) -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="circuit-box">
+        <div class="os-dots"><span></span><span></span><span></span></div>
+        <div class="cb-inner">
+          <div class="cb-label">PSI</div>
+          <div class="cb-value">220/25kV</div>
+          <div class="cb-line"></div>
+          <div class="cb-label">STATUS</div>
+          <div class="cb-value online">● ONLINE</div>
+        </div>
+        <div class="cb-inner">
+          <div class="cb-label">OHE</div>
+          <div class="cb-value">196 KM</div>
+          <div class="cb-line"></div>
+          <div class="cb-label">TRACK</div>
+          <div class="cb-value">220 TKM</div>
+        </div>
+        <div class="cb-inner full">
+          <div class="cb-label">CURRENT PROJECT</div>
+          <div class="cb-value sm">BSRP — AECOM INDIA</div>
+          <div class="cb-progress">
+            <div class="cb-progress-bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <span>TRACTION SUBSTATION ✦ OHE EXECUTION ✦ RAILWAY ELECTRIFICATION ✦ PSI COMMISSIONING ✦ PROJECT MANAGEMENT ✦
+        RVNL ✦ K-RIDE ✦ BSRP ✦ SWR ✦ AECOM ✦ RDSO STANDARDS ✦&nbsp;</span>
+      <span>TRACTION SUBSTATION ✦ OHE EXECUTION ✦ RAILWAY ELECTRIFICATION ✦ PSI COMMISSIONING ✦ PROJECT MANAGEMENT ✦
+        RVNL ✦ K-RIDE ✦ BSRP ✦ SWR ✦ AECOM ✦ RDSO STANDARDS ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">ABOUT</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left column -->
+        <div class="about-left">
+          <div class="about-photo-block">
+            <div class="photo-placeholder" role="img" aria-label="Rajkumar Profile Photo">
+              <img src="WhatsApp%20Image%202026-04-12%20at%2018.24.16.jpeg" alt="Rajkumar"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: top center; position: absolute; inset: 0;" />
+              <div class="photo-tag" style="z-index: 2;">B.E. EEE — 7.97 CGPA</div>
+            </div>
+          </div>
+          <div class="about-quick">
+            <div class="quick-item">
+              <span class="qi-label">LOCATION</span>
+              <span class="qi-val">Thoppur, Salem, Tamil Nadu</span>
+            </div>
+            <div class="quick-item">
+              <span class="qi-label">EMAIL</span>
+              <span class="qi-val">er.rajrly@gmail.com</span>
+            </div>
+            <div class="quick-item">
+              <span class="qi-label">PHONE</span>
+              <span class="qi-val">+91 99527 05252</span>
+            </div>
+            <div class="quick-item">
+              <span class="qi-label">LANGUAGES</span>
+              <span class="qi-val">EN · TA · HI · KN</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="about-right">
+          <p class="about-big">
+            Detail-oriented railway <span class="highlight">infrastructure engineer</span> with 11.5+ years across
+            Indian Railways, Metro, and Commercial Power Systems.
+          </p>
+          <p class="about-body">
+            Specialized in the complete lifecycle of <strong>Traction Substations (TSS)</strong> and <strong>Overhead
+              Equipment (OHE)</strong> — from project initialization and design validation to installation, testing,
+            commissioning, and final handover. Deep expertise in RDSO/ACTM standards with cross-functional coordination
+            across RVNL, SWR, and K-RIDE.
+          </p>
+          <div class="about-domains">
+            <span class="domain-pill">Railway Electrification</span>
+            <span class="domain-pill">PSI Systems</span>
+            <span class="domain-pill">OHE Design &amp; Execution</span>
+            <span class="domain-pill">HV Substation T&amp;C</span>
+            <span class="domain-pill">Project Management</span>
+            <span class="domain-pill">BOQ &amp; Billing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">EXPERIENCE</h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Job 1 — AECOM -->
+        <div class="tl-item" data-index="0">
+          <div class="tl-marker" aria-hidden="true">
+            <div class="tl-dot current"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Project Engineer — GC/PSI (K4)</div>
+                <div class="tl-company">AECOM India Pvt. Ltd.</div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Jun 2025 – Present</span>
+                <span class="tl-badge current-badge">CURRENT</span>
+              </div>
+            </div>
+            <div class="tl-client">Client: K-RIDE (Karnataka) · BSRP</div>
+            <p class="tl-project">Bengaluru Sub-Urban Railway Project — OHE modification 15 TKM / 21 RKM</p>
+            <ul class="tl-bullets">
+              <li>Preparing tender documents and BOQ for Power &amp; Traction Works</li>
+              <li>Interface coordination with DDC, Civil &amp; MEP teams</li>
+              <li>Site surveys for RSS locations and OHE modification requirements</li>
+              <li>Review and validation of interface and design documentation</li>
+              <li>IR approvals coordination for proposed OHE modifications</li>
+            </ul>
+            <div class="tl-tags">
+              <span>BSRP</span><span>OHE</span><span>K-RIDE</span><span>PSI</span><span>Tender BOQ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2 — Manipal -->
+        <div class="tl-item" data-index="1">
+          <div class="tl-marker" aria-hidden="true">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Deputy Project Manager</div>
+                <div class="tl-company">Manipal Energy &amp; Infratech Ltd.</div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Aug 2023 – Jun 2025</span>
+              </div>
+            </div>
+            <div class="tl-client">Client: Southwestern Railway (SWR) — Bengaluru</div>
+            <p class="tl-project">Baiyappanahalli–Channasandra Yard Doubling — OHE modification 4 TKM / 15 RKM</p>
+            <ul class="tl-bullets">
+              <li>Managed end-to-end PSI &amp; OHE execution including material planning, commissioning and handover
+              </li>
+              <li>Reviewed engineering drawings (LOP, CSD, SED, Sectioning) per RDSO standards</li>
+              <li>Handled budgets, vendor coordination, RITES inspection approvals</li>
+              <li>Planned and executed Power Block and Non-Power Block activities</li>
+              <li>Managed billing, reconciliation, certifications and dispute resolution</li>
+            </ul>
+            <div class="tl-tags">
+              <span>SWR</span><span>DPM</span><span>OHE</span><span>PSI</span><span>Billing</span><span>RDSO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 3 — Texmaco -->
+        <div class="tl-item" data-index="2">
+          <div class="tl-marker" aria-hidden="true">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Project Engineer</div>
+                <div class="tl-company">Texmaco Rail &amp; Engineering Ltd. (Bright Power Division)</div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Sep 2019 – Aug 2023</span>
+              </div>
+            </div>
+            <div class="tl-client">Client: Rail Vikas Nigam Ltd. (RVNL)</div>
+            <p class="tl-project">Baiyappanahalli–Omlur Single Line — 196 KM / 220 TKM · TSS-4 · SP/SSP-13 · OHE
+              Depots-2</p>
+            <ul class="tl-bullets">
+              <li>Reviewed and validated drawings: Location Plans, GADs, Earth Mat, Equipment Layouts</li>
+              <li>Supervised PSI — structure erection, earth grid, transformer &amp; switchgear installation</li>
+              <li>T&amp;C: IR tests, CT/PT ratio/polarity, tan-delta, earth resistance for TSS/SP/SSP/OHE</li>
+              <li>Managed OHE execution, General Electrical works and project billing</li>
+              <li>Attended weekly client review meetings and reported stakeholder progress</li>
+            </ul>
+            <div class="tl-tags">
+              <span>RVNL</span><span>196 KM OHE</span><span>TSS</span><span>T&amp;C</span><span>RDSO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 4 — Micron -->
+        <div class="tl-item" data-index="3">
+          <div class="tl-marker" aria-hidden="true">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <div class="tl-role">Sr. T&amp;C Engineer → T&amp;C Engineer</div>
+                <div class="tl-company">Micron Electricals, Bangalore &amp; Chennai</div>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-date">Apr 2014 – Aug 2019</span>
+              </div>
+            </div>
+            <div class="tl-client">Clients: WIPRO · TCS Siruseri · TCS Gandhinagar</div>
+            <p class="tl-project">66kV, 33kV, 11kV &amp; LT Substations — Erection, Testing &amp; Commissioning</p>
+            <ul class="tl-bullets">
+              <li>T&amp;C of 66kV HT, 33/11kV, 11/0.44kV panels, ACBs, VCBs and step-down transformers</li>
+              <li>CT/PT tests, protection relay checks, Hi-Pot tests for HT cables and bus bars</li>
+              <li>Testing UPS, raw power DBs, ring main distribution systems</li>
+              <li>Prepared test reports and handed over projects to clients</li>
+            </ul>
+            <div class="tl-tags">
+              <span>WIPRO</span><span>TCS</span><span>HV T&amp;C</span><span>66kV</span><span>33kV</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ══════════════ PROJECTS ══════════════ -->
+  <section class="projects section" id="projects">
+    <div class="projects-sticky">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <h2 class="section-title">KEY PROJECTS</h2>
+        </div>
+      </div>
+
+      <div class="projects-horizontal">
+        <div class="proj-grid">
+
+          <div class="proj-card large">
+            <div class="proj-num" aria-hidden="true">01</div>
+            <div class="proj-body">
+              <div class="proj-cat">RAILWAY — ACTIVE</div>
+              <h3>Bengaluru Suburban Railway (BSRP)</h3>
+              <p>148.17 KM across C1–C4 corridors. Includes 6× 220/33/25kV RSS and full OHE works. Currently engaged in
+                design review and GC/PSI execution under AECOM.</p>
+              <div class="proj-scope">
+                <span>220/33/25kV RSS × 6</span><span>148.17 KM</span><span>K-RIDE</span>
+              </div>
+            </div>
+            <div class="proj-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-num" aria-hidden="true">02</div>
+            <div class="proj-body">
+              <div class="proj-cat">RAILWAY — COMPLETED</div>
+              <h3>Baiyappanahalli–Omlur Rail Electrification</h3>
+              <p>Full single-line electrification — 196 KM mainline, 220 TKM, 4× TSS, 13× SP/SSP, 2× OHE Depots for
+                RVNL.
+              </p>
+              <div class="proj-scope">
+                <span>196 KM OHE</span><span>4× TSS</span><span>RVNL</span>
+              </div>
+            </div>
+            <div class="proj-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-num" aria-hidden="true">03</div>
+            <div class="proj-body">
+              <div class="proj-cat">RAILWAY — COMPLETED</div>
+              <h3>Baiyappanahalli–Channasandra Doubling</h3>
+              <p>OHE modification for doubling line — 4 TKM, 15 RKM. Managed as Deputy Project Manager for SWR
+                Bengaluru.
+              </p>
+              <div class="proj-scope">
+                <span>4 TKM</span><span>15 RKM</span><span>SWR</span>
+              </div>
+            </div>
+            <div class="proj-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="proj-card">
+            <div class="proj-num" aria-hidden="true">04</div>
+            <div class="proj-body">
+              <div class="proj-cat">INDUSTRIAL — COMPLETED</div>
+              <h3>WIPRO &amp; TCS Substation Projects</h3>
+              <p>66kV, 33kV, 11kV substations for WIPRO Bangalore, TCS Siruseri &amp; TCS Gandhinagar. Full T&amp;C
+                lifecycle.</p>
+              <div class="proj-scope">
+                <span>66kV T&amp;C</span><span>WIPRO · TCS</span><span>Multi-site</span>
+              </div>
+            </div>
+            <div class="proj-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <div class="proj-card accent-card">
+            <div class="proj-num" aria-hidden="true">05</div>
+            <div class="proj-body">
+              <div class="proj-cat">PSI HIGHLIGHT</div>
+              <h3>110/25kV &amp; 220/25kV Traction Substations</h3>
+              <p>I&amp;T&amp;C of 3× 110/25kV TSS (HSRA, PCV, TPP) and 1× 220/25kV TSS (YNK) across active railway
+                corridors.</p>
+              <div class="proj-scope">
+                <span>TSS × 4</span><span>SP/SSP × 13</span><span>1×25kV</span>
+              </div>
+            </div>
+            <div class="proj-arrow" aria-hidden="true">→</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">SKILLS &amp; EXPERTISE</h2>
+      </div>
+
+      <div class="skills-layout">
+
+        <div class="skills-col">
+          <h3 class="skills-cat">Technical Core</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-item"><span>OHE Design &amp; Execution</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="96"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Traction Substation (PSI)</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>T&amp;C (HV/MV/LV Systems)</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>RDSO / ACTM Standards</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Drawing Review &amp; Validation</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>BOQ &amp; Tender Preparation</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <h3 class="skills-cat">Management</h3>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-item"><span>Project Management</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="93"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Client Coordination</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="91"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Team Leadership</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Billing &amp; Reconciliation</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="87"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Material &amp; Vendor Mgmt</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Decision Making</span>
+              <div class="bar">
+                <div class="bar-fill" data-width="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <h3 class="skills-cat">Domains Known</h3>
+          <div class="domain-grid">
+            <div class="dg-item"><span class="dg-icon">⚡</span>Traction Power (1×25kV)</div>
+            <div class="dg-item"><span class="dg-icon">🚆</span>Indian Railways (IR)</div>
+            <div class="dg-item"><span class="dg-icon">🏙️</span>Metro Rail Systems</div>
+            <div class="dg-item"><span class="dg-icon">🏭</span>Industrial HV Substations</div>
+            <div class="dg-item"><span class="dg-icon">📐</span>Design &amp; GC Consultancy</div>
+            <div class="dg-item"><span class="dg-icon">🔌</span>66kV / 33kV / 11kV T&amp;C</div>
+            <div class="dg-item"><span class="dg-icon">📋</span>RITES Inspection</div>
+            <div class="dg-item"><span class="dg-icon">📡</span>Power Block Activities</div>
+          </div>
+
+          <h3 class="skills-cat" style="margin-top:2rem">Education</h3>
+          <div class="edu-box">
+            <div class="edu-item">
+              <span class="edu-deg">B.E. Electrical &amp; Electronics Engineering</span>
+              <span class="edu-college">Muthayammal Engineering College, Rasipuram</span>
+              <span class="edu-yr">2014 · CGPA 7.97</span>
+            </div>
+            <div class="edu-item">
+              <span class="edu-deg">Diploma in Electrical Engineering</span>
+              <span class="edu-college">Sri Venkateswaraa Polytechnic College, Dharmapuri</span>
+              <span class="edu-yr">2011 · 91.97%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">CONTACT</h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-left">
+          <p class="contact-headline">Let's work on<br /><span>something big.</span></p>
+          <p class="contact-sub">Available for senior engineering and project management opportunities in railway
+            electrification and power infrastructure.</p>
+
+          <div class="contact-items">
+            <a href="mailto:er.rajrly@gmail.com" class="ci">
+              <span class="ci-icon" aria-hidden="true">✉</span>
+              <div>
+                <span class="ci-label">EMAIL</span>
+                <span class="ci-val">er.rajrly@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919952705252" class="ci">
+              <span class="ci-icon" aria-hidden="true">☎</span>
+              <div>
+                <span class="ci-label">PHONE</span>
+                <span class="ci-val">+91 99527 05252</span>
+              </div>
+            </a>
+            <div class="ci">
+              <span class="ci-icon" aria-hidden="true">📍</span>
+              <div>
+                <span class="ci-label">LOCATION</span>
+                <span class="ci-val">Thoppur, Salem, Tamil Nadu — 636351</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" onsubmit="handleForm(event)" novalidate>
+            <div class="form-group">
+              <label for="f-name">YOUR NAME</label>
+              <input id="f-name" type="text" placeholder="Full Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="f-email">EMAIL</label>
+              <input id="f-email" type="email" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="f-msg">MESSAGE</label>
+              <textarea id="f-msg" placeholder="Tell me about the opportunity..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">SEND MESSAGE →</button>
+            <div class="form-success" id="formSuccess" role="status">✓ Message noted — I'll get back to you!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">RK<span>.</span></div>
+      <p class="footer-copy">M. Rajkumar · Railway &amp; Power Engineer</p>
+      <p class="footer-made">Built with passion · By an engineer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
